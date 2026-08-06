@@ -1,6 +1,6 @@
 cask "mpl" do
-  version "0.35.0"
-  sha256 "981ddbfb19ea350f2f861be837f5a63e6c6836bd64028d157ed1c858e2fad135"
+  version "0.36.0"
+  sha256 "9919162fef68805d741031d8d2c0d28329e51b809c836a1e91bd5d8671e06459"
 
   url "https://github.com/Mindpool-Labs/mpl/releases/download/v#{version}/mpl-aarch64-apple-darwin.tar.gz"
   name "mpl"
