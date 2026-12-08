@@ -1,7 +1,11 @@
 # Mindpool-Labs Homebrew Tap
 
-    brew install --cask mindpool-labs/tap/mpl
+Official Homebrew tap for Apache-2.0 Mindpool Labs developer tools.
 
-`mpl` — the mindpool local-AI CLI (macOS Apple Silicon). Binaries are
-Developer-ID signed + notarized. Source is proprietary; see
-https://github.com/Mindpool-Labs/mpl for releases.
+## Install `mpl` (v1.0.0+)
+
+```sh
+brew install Mindpool-Labs/tap/mpl
+```
+
+Source repository: https://github.com/Mindpool-Labs/mpl-oss
